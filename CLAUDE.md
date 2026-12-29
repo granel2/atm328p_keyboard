@@ -45,10 +45,12 @@ STM32F407 (ведомый `0x30`).
 
 ## Справочные материалы
 
-- Склад: `E:\MEGAsync_R91\Mega_Git_R91\Cowork_MyStock\STOCK.md` — **только читать**
+- Склад: `E:\MEGAsync_R91\Mega_Git_R91\Claude_MyStock\STOCK.md` — **только читать**
   (ведётся через Cowork). Клавиатура — ID 18.
-- Datasheet'ы: `E:\MEGAsync_R91\Mega_Git_R91\Cowork_MyStock\datasheets\`
+- Поиск по складу — скриптом: `python E:\MEGAsync_R91\Mega_Git_R91\Claude_MyStock\tools\find_stock.py слово` (фильтры: `--help`).
+  `STOCK.md` целиком не читать.
+- Datasheet'ы: `E:\MEGAsync_R91\Mega_Git_R91\Claude_MyStock\datasheets\`
   (txt-копии в `txt\` — искать grep'ом). Параметры брать оттуда, а не по памяти.
   Есть `stm32f407.pdf`, `keypad_4x4_membrane.pdf`. Datasheet ATmega328P — в проекте:
-  `docs\atmega328p.PDF` (полный), `docs\atmega328p_.PDF`.
+  `E:\MEGAsync_R91\Mega_Git_R91\Claude_MyStock\datasheets\ATmega48_88_168_328\8161D_ATmega328P_datasheet.pdf` (полный), `E:\MEGAsync_R91\Mega_Git_R91\Claude_MyStock\datasheets\ATmega48_88_168_328\8025_ATmega48-328_summary.pdf`.
 - Проект основного модуля: `..\stm32f407_lan`.

@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"clangd.arguments": [
+			"--compile-commands-dir=${workspaceFolder}",
+			"--query-driver=**/avr-g*.exe"
+		],
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
